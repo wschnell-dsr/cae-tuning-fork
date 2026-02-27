@@ -1,0 +1,65 @@
+{
+    "study": "run/study_01",
+    "meshing": {
+        "mesh_01": {
+            "t_prong": 0.000300,
+            "b_prong": 0.000800,
+            "l_prong": 0.003000,
+            "b_tip": 0.000400,
+            "l_tip": 0.000500,
+            "l_base": 0.001200,
+            "b_base": 0.000400,
+            "ng_max_size": 0.000050,
+            "ng_min_size": 0.000002
+        },
+        "mesh_02": {
+            "t_prong": 0.000300,
+            "b_prong": 0.000800,
+            "l_prong": 0.004000,
+            "b_tip": 0.000400,
+            "l_tip": 0.000500,
+            "l_base": 0.001200,
+            "b_base": 0.000400,
+            "ng_max_size": 0.000050,
+            "ng_min_size": 0.000002
+        }
+    },
+    "modal": {
+        "modal_01_steel": {
+            "name": "modal",
+            "template": "resource/tuning_fork_modal.inp.jinja",
+            "mesh": "mesh_01",
+            "material": {"name": "STEEL", "density": 7850, "youngs": 210e9, "pratio": 0.3},
+            "elset_name": "C3D4",
+            "boundary_fix": "bottom_outside",
+            "n_frequencies": 16
+        },
+        "modal_01_copper": {
+            "name": "modal",
+            "template": "resource/tuning_fork_modal.inp.jinja",
+            "mesh": "mesh_01",
+            "material": {"name": "CU", "density": 8930, "youngs": 130e9, "pratio": 0.34},
+            "elset_name": "C3D4",
+            "boundary_fix": "bottom_outside",
+            "n_frequencies": 16
+        },
+        "modal_02_steel": {
+            "name": "modal",
+            "template": "resource/tuning_fork_modal.inp.jinja",
+            "mesh": "mesh_02",
+            "material": {"name": "STEEL", "density": 7850, "youngs": 210e9, "pratio": 0.3},
+            "elset_name": "C3D4",
+            "boundary_fix": "bottom_outside",
+            "n_frequencies": 16
+        },
+        "modal_02_copper": {
+            "name": "modal",
+            "template": "resource/tuning_fork_modal.inp.jinja",
+            "mesh": "mesh_02",
+            "material": {"name": "CU", "density": 8930, "youngs": 130e9, "pratio": 0.34},
+            "elset_name": "C3D4",
+            "boundary_fix": "bottom_outside",
+            "n_frequencies": 16
+        }
+    }
+}

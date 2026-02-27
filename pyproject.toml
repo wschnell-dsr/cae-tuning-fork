@@ -1,0 +1,17 @@
+[tool.lint]
+line-length = 200
+
+[tool.ruff]
+line-length = 200
+
+[tool.mypy]
+line-length = 200
+
+[tool.pylsp]
+line-length = 200
+
+[tool.pyright]
+select = ["E", "F", "I", "N", "ERA", "NPY", "PL", "FLY", "RUF"]
+ignore = [
+]
+line-length = 200
