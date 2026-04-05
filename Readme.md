@@ -1,4 +1,4 @@
-# README - singing_bowl
+# README - tuning_fork
 
 This repo is an example of an FEM analysis with Calculix of a vibrating bowl. It is intended as an example
 of the workflow for geometry creation and meshing with Salome, followed by calculation with Calculix.
