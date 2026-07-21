@@ -1,6 +1,6 @@
 # README - tuning_fork
 
-This repo is an example of an FEM analysis with Calculix of a vibrating bowl. It is intended as an example
+This repo is an example of an FEM analysis with Calculix of a tuning fork. It is intended as an example
 of the workflow for geometry creation and meshing with Salome, followed by calculation with Calculix.
 Postprocessing is done in python with pyvista and cxx2paraview. This tested in Ubuntu 24.04.
 
